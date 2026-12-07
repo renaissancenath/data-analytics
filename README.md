@@ -1,8 +1,9 @@
-# netflix titles analysis
+# Data Analytics
 
-my project for a data analysis internship. took the netflix movies & tv shows dataset from kaggle and worked on it for 4 weeks: cleaning, formulas + pivots, charts, and then a final insights report.
+my project for a data analysis. took the netflix movies & tv shows dataset from kaggle and worked on it for 4 weeks: cleaning, formulas + pivots, charts, and then a final insights report.
 
 dataset: https://www.kaggle.com/datasets/shivamb/netflix-shows
+
 google sheet: https://docs.google.com/spreadsheets/d/1ORP26mu3gP_ews-AtMskXzJOmY-UAtWpvy3V8zxKrMA/edit?usp=sharing
 
 ![dashboard](week3/w3_dashboard.png)
